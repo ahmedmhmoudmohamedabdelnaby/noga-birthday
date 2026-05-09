@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-playfair: var(--font-playfair), serif;
+  --font-poppins: var(--font-poppins), sans-serif;
+  --font-great-vibes: var(--font-great-vibes), cursive;
+
+  --color-rose-gold: #b76e79;
+  --color-soft-pink: #fdf2f8;
+  --color-deep-purple: #5a3a41;
+  --color-mystic-dark: #fff5f8;
+}
+
+:root {
+  --background: #fff5f8;
+  --foreground: #5a3a41;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+}
+
+/* Base Lenis Smooth Scroll Styles */
+html.lenis, html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+.lenis.lenis-smooth iframe {
+  pointer-events: none;
+}
+
+/* Cinematic Utilities */
+.glass {
+  background: rgba(255, 255, 255, 0.4);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  box-shadow: 0 8px 32px 0 rgba(183, 110, 121, 0.15);
+}
+
+.text-glow {
+  text-shadow: 0 0 20px rgba(183, 110, 121, 0.3);
+}
